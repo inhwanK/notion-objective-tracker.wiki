@@ -1,1 +1,1 @@
-Welcome to the notion-reminder wiki!
+- 요구사항
