@@ -9,4 +9,4 @@
 #### Notion 리마인더의 한계 보완 
 - Notion 자체 알림은 앱 내부 알림이나 이메일로만 제공되기 때문에, 즉각적인 확인이 어렵거나 놓치기 쉬움. 이를 보완하여 정해진 시간에 Notion 일정 알림을 KakaoTalk 메시지로 받아볼 수 있게 자동화.
 
-- [요구사항](https://github.com/inhwanK/notion-reminder/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
+### [세부 요구사항](https://github.com/inhwanK/notion-reminder/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
